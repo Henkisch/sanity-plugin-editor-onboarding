@@ -26,9 +26,11 @@ let fakeClient: {
 // `t` is made to interpolate its values, so the step counter can be asserted on
 // like any other piece of text instead of being skipped entirely.
 vi.mock('sanity', () => ({
-  SANITY_VERSION: '6.12.0',
+  SANITY_VERSION: '7.0.0',
   useClient: () => fakeClient,
   useCurrentUser: () => currentUser,
+}))
+vi.mock('sanity/i18n', () => ({
   useTranslation: () => ({
     t: (key: string, values?: Record<string, unknown>) =>
       values ? `${key}:${JSON.stringify(values)}` : key,

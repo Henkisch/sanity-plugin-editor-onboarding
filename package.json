@@ -3,26 +3,38 @@
   "version": "1.2.0",
   "description": "Interactive, unobtrusive onboarding tours for Sanity Studio editors — with a zero-config library of core Sanity concepts.",
   "keywords": [
+    "guide",
+    "onboarding",
     "sanity",
     "sanity-plugin",
-    "onboarding",
+    "studio",
     "tour",
-    "walkthrough",
-    "guide",
-    "studio"
+    "walkthrough"
   ],
   "homepage": "https://github.com/Henkisch/sanity-plugin-editor-onboarding#readme",
   "bugs": {
     "url": "https://github.com/Henkisch/sanity-plugin-editor-onboarding/issues"
   },
+  "license": "MIT",
+  "author": "Henrik Larsson <henrik@kodamera.se>",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Henkisch/sanity-plugin-editor-onboarding.git"
   },
-  "license": "MIT",
-  "author": "Henrik Larsson <henrik@kodamera.se>",
-  "sideEffects": false,
+  "bin": {
+    "sanity-plugin-editor-onboarding": "bin/cli.mjs"
+  },
+  "workspaces": [
+    "test-studio"
+  ],
+  "files": [
+    "bin",
+    "dist",
+    "SKILL.md"
+  ],
   "type": "module",
+  "sideEffects": false,
+  "types": "./dist/index.d.ts",
   "exports": {
     ".": {
       "source": "./src/index.ts",
@@ -34,12 +46,14 @@
     },
     "./package.json": "./package.json"
   },
-  "types": "./dist/index.d.ts",
-  "files": [
-    "bin",
-    "dist",
-    "SKILL.md"
-  ],
+  "publishConfig": {
+    "exports": {
+      ".": "./dist/index.js",
+      "./init": "./dist/init.js",
+      "./package.json": "./package.json"
+    },
+    "access": "public"
+  },
   "scripts": {
     "build": "plugin-kit verify-package --silent && pkg-utils build --strict --check --clean",
     "check:links": "node scripts/check-docs-links.mjs",
@@ -69,9 +83,9 @@
     "oxfmt": "^0.63.0",
     "oxlint": "^1.82.0",
     "oxlint-tsgolint": "^7.0.2001",
-    "react": "^19.2.8",
-    "react-dom": "^19.2.8",
-    "sanity": "^6.16.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^6.27.0",
     "semantic-release": "^25.0.9",
     "styled-components": "^6.5.3",
     "typescript": "^6.0.3",
@@ -79,30 +93,16 @@
   },
   "peerDependencies": {
     "react": "^19.2",
-    "sanity": "^6.14.1",
+    "sanity": "^6.27.0 || ^7.0.0-0",
     "styled-components": "^6.1"
   },
+  "browserslist": "extends @sanity/browserslist-config",
   "engines": {
     "node": ">=20.19 <22 || >=22.12"
   },
-  "publishConfig": {
-    "access": "public",
-    "exports": {
-      ".": "./dist/index.js",
-      "./init": "./dist/init.js",
-      "./package.json": "./package.json"
-    }
-  },
-  "browserslist": "extends @sanity/browserslist-config",
-  "workspaces": [
-    "test-studio"
-  ],
   "sanityPlugin": {
     "verifyPackage": {
       "tsconfig": false
     }
-  },
-  "bin": {
-    "sanity-plugin-editor-onboarding": "bin/cli.mjs"
   }
 }
