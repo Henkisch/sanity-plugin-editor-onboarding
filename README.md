@@ -28,7 +28,7 @@ the point.
 npm install sanity-plugin-editor-onboarding
 ```
 
-Works with Sanity Studio v6.27+ and v7. On older Studio v6 releases, use
+Works with Sanity Studio v6.28+ and v7. On older Studio v6 releases, use
 `npm install sanity-plugin-editor-onboarding@^1.2`.
 
 ```ts
