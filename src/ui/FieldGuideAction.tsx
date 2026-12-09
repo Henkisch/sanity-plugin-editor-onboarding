@@ -1,11 +1,7 @@
 import {BookIcon} from '@sanity/icons/Book'
 import {useCallback, useMemo} from 'react'
-import {
-  defineDocumentFieldAction,
-  pathToString,
-  useTranslation,
-  type DocumentFieldAction,
-} from 'sanity'
+import {defineDocumentFieldAction, pathToString, type DocumentFieldAction} from 'sanity'
+import {useTranslation} from 'sanity/i18n'
 
 import {pathToFieldName} from '../core/fieldHelp'
 import {useOnboardingOptional} from '../core/OnboardingProvider'
