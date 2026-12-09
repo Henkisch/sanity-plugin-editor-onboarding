@@ -498,7 +498,7 @@ while a guide is open, which is why `aria-modal` is `false`.
   checked weekly in CI (`npm run check:links`), but a link can still be dead for
   up to a week. Point them at your own documentation instead — see below.
 
-Verified against `sanity@6.16.0`. On a newer Studio major the plugin logs one
+Verified against `sanity@6.16.0` and `sanity@7.0.0`. On a newer Studio major the plugin logs one
 console warning to the developer; nothing is shown to editors, and steps whose
 targets have moved skip themselves as usual.
 

@@ -28,7 +28,7 @@ import {canUseTool, resolveToolSettings} from './ui/toolSettings'
  * The Studio major this plugin's `data-testid` selectors and docs links were
  * last walked against by hand. See the README.
  */
-const VERIFIED_STUDIO_MAJOR = 6
+const VERIFIED_STUDIO_MAJOR = 7
 
 /**
  * Tell the developer — never the editor — when the Studio is newer than
