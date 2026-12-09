@@ -1,5 +1,8 @@
 # sanity-plugin-editor-onboarding
 
+[![npm version](https://img.shields.io/npm/v/sanity-plugin-editor-onboarding.svg)](https://www.npmjs.com/package/sanity-plugin-editor-onboarding)
+![Sanity Studio v6.28+ and v7](https://img.shields.io/badge/Sanity%20Studio-v6.28%2B%20%7C%20v7-red)
+
 Short, unobtrusive guided tours for Sanity Studio editors — with a library of
 core Sanity concepts that works with **zero configuration**.
 
