@@ -5,6 +5,12 @@
 All notable changes to this project will be documented in this file. See
 [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.3.1](https://github.com/Henkisch/sanity-plugin-editor-onboarding/compare/v1.3.0...v1.3.1) (2026-12-09)
+
+### Bug Fixes
+
+- stop warning that Studio v7 is unverified ([62c93f4](https://github.com/Henkisch/sanity-plugin-editor-onboarding/commit/62c93f4f845d586d7775326cc982004800c52968))
+
 ## [1.3.0](https://github.com/Henkisch/sanity-plugin-editor-onboarding/compare/v1.2.0...v1.3.0) (2026-12-09)
 
 ### Features
